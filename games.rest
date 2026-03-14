@@ -1,0 +1,1 @@
+GET https://api.rawg.io/api/games?page_size=1&key=23bbe765fbe640c192d18e1f6c5987d3
